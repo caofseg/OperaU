@@ -1,7 +1,9 @@
 # OperaU
 <img width="639" height="358" alt="image" src="https://github.com/user-attachments/assets/f36f0478-d89d-4f63-80f6-82a75d8b2977" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b3cef08c-219b-4c36-816f-f588e9299c9d" />
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/11656493-65bb-42f0-a6f1-864d6986edbb" />
+<img width="1280" height="720" alt="2026-11-29_12 17 09 568_DRC" src="https://github.com/user-attachments/assets/45cbf680-4f79-4d9e-9ee8-97a4ceaec159" />
+<img width="1280" height="720" alt="2026-11-29_12 23 29 675_DRC" src="https://github.com/user-attachments/assets/b0fa3e67-668b-4e5e-8ea3-670c8908d945" />
+
+
 
 
 OperaU is a 3DO emulator for the Nintendo Wii U, packaged as a standalone WUHB homebrew application. This project aims to bring 3DO gaming to the Wii U platform. The emulator is based on the Opera core, and AI tools (Claude Code) were used during its development.
